@@ -1,13 +1,25 @@
-# Gemini AI Express App 🚀
+# Gemini Express AI 🚀
 
-Simple Express.js app using Google Gemini API.
+A simple Node.js + Express application that integrates **Google Gemini API** to generate AI responses from user prompts.
 
-## Features
-- Express + EJS
-- Google Gemini API
-- Prompt based AI response
+---
 
-## Setup
+## ✨ Features
+- Express.js backend
+- Google Gemini API integration
+- EJS view engine
+- Clean API endpoint for AI responses
+- Secure environment variables using dotenv
 
-```bash
-npm install
+---
+
+## 🛠 Tech Stack
+- Node.js
+- Express.js
+- Google Gemini API (`@google/genai`)
+- EJS
+- dotenv
+
+---
+
+
